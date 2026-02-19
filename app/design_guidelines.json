@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "name": "Saitej Lodging",
+    "tagline": "Your Gateway to Raigad's Wonders",
+    "metaphor": "The Compass & The Root",
+    "vibe": "Serene, Organic, Adventurous, Welcoming",
+    "emotional_tone": "The comfort of a home base before the thrill of exploration.",
+    "target_audience": "Families, Nature Lovers, History Buffs, Trekking Groups"
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display",
+      "weights": ["400", "600", "700"],
+      "usage": "Hero titles, Section headers, Destination names",
+      "letter_spacing": "tracking-tight",
+      "fallback": "serif"
+    },
+    "body": {
+      "family": "Outfit",
+      "weights": ["300", "400", "500"],
+      "usage": "Paragraphs, UI elements, Card details",
+      "letter_spacing": "tracking-normal",
+      "fallback": "sans-serif"
+    },
+    "mono": {
+        "family": "JetBrains Mono",
+        "usage": "Distances, Coordinates, Technical specs"
+    }
+  },
+  "colors": {
+    "light_mode": {
+      "background": "#F7F9F5",
+      "surface": "#FFFFFF",
+      "primary": "#4A6741", 
+      "secondary": "#8DA399",
+      "accent": "#D4A373",
+      "text_primary": "#1A2F1C",
+      "text_secondary": "#5C6B5E",
+      "border": "#E2E8E0"
+    },
+    "dark_mode": {
+      "background": "#0F1C15",
+      "surface": "#1A2F23",
+      "primary": "#8FB383",
+      "secondary": "#5C8D89",
+      "accent": "#E6B88A",
+      "text_primary": "#F1F5F0",
+      "text_secondary": "#A3B5A6",
+      "border": "#2C3E32"
+    },
+    "palette_names": {
+      "primary": "Sage Forest",
+      "secondary": "River Mist",
+      "accent": "Sunset Gold"
+    }
+  },
+  "visual_enhancers": {
+    "radius": "rounded-2xl",
+    "shadows": {
+      "card": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hover": "shadow-[0_8px_30px_rgb(0,0,0,0.12)]",
+      "glow": "drop-shadow-[0_0_15px_rgba(74,103,65,0.3)]"
+    },
+    "glassmorphism": {
+      "light": "bg-white/70 backdrop-blur-md border border-white/40",
+      "dark": "bg-black/40 backdrop-blur-md border border-white/10"
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to bottom, transparent 0%, rgba(15,28,21,0.6) 100%)",
+      "active_node": "radial-gradient(circle, rgba(74,103,65,0.2) 0%, transparent 70%)"
+    }
+  },
+  "grid_layout": {
+    "container": "container mx-auto px-4 md:px-8 max-w-7xl",
+    "section_spacing": "py-20 md:py-32",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8"
+  },
+  "components": {
+    "InteractiveCompass": {
+      "description": "The centerpiece. A central node (Saitej Lodging) with branching lines to destination nodes. Lines animate (draw themselves) on scroll. Hovering a destination node expands it into a card.",
+      "tech": "Framer Motion (layout animations) + React State",
+      "interaction": "Hover to reveal details (Distance, Time, Best Season). Click to scroll to detailed section."
+    },
+    "DestinationCard": {
+      "style": "Glassmorphism panel. Image on top (or as background with overlay). Typography is crisp.",
+      "behavior": "Tilts slightly on hover (3D transform)."
+    },
+    "TestimonialCarousel": {
+        "style": "Minimalist slider. Large quote marks in Accent color.",
+        "tech": "Embla Carousel (via Shadcn)"
+    }
+  },
+  "image_urls": {
+    "hero": {
+      "url": "https://images.pexels.com/photos/30308411/pexels-photo-30308411.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Raigad Fort Aerial View",
+      "desc": "Use as main hero background with heavy overlay"
+    },
+    "destinations": {
+      "raigad_fort": "https://images.pexels.com/photos/30308411/pexels-photo-30308411.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "mahabaleshwar": "https://images.pexels.com/photos/32397396/pexels-photo-32397396.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "diveagar_beach": "https://images.pexels.com/photos/4661100/pexels-photo-4661100.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "waterfall": "https://images.pexels.com/photos/29548251/pexels-photo-29548251.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    "lodging": {
+      "room_interior": "https://images.pexels.com/photos/3754595/pexels-photo-3754595.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exterior": "https://images.pexels.com/photos/33824474/pexels-photo-33824474.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "food": "https://images.pexels.com/photos/17223838/pexels-photo-17223838.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    "people": {
+        "happy_couple": "https://images.unsplash.com/photo-1750716190448-632260bdda7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGNvdXBsZSUyMGhpa2luZyUyMG5hdHVyZXxlbnwwfHx8fDE3NzE1MDE3NzJ8MA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "INSTALL: `npm install framer-motion` (or yarn add) immediately. This is required for the flow-chart animations.",
+    "FONTS: Import 'Playfair Display' and 'Outfit' from Google Fonts in `index.css`.",
+    "THEME: Ensure `tailwind.config.js` has the custom colors extended as `sage`, `river`, `sand`, etc. or map them to primary/secondary.",
+    "FLOW CHART LOGIC: Create a central node component. Use SVG lines (absolute positioned) to connect to child nodes. Animate `stroke-dasharray` for the 'drawing' effect on load.",
+    "RESPONSIVE: On mobile, stack the flow chart vertically or make it a horizontal scrollable timeline. The radial layout only works well on Tablet+.",
+    "SHADCN: Use `Card`, `Button`, `Dialog` (for booking), `Carousel` (for gallery). Customize their rounded corners to `rounded-2xl`."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Avoid 'Inter' font for headings.",
+    "Use generous padding (py-24) for sections.",
+    "Ensure 4.5:1 contrast ratio for text."
+  ]
+}
